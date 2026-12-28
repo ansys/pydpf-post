@@ -37,16 +37,25 @@ classifiers = [
 [tool.flit.module]
 name = "ansys.dpf.post"
 
+[tool.ruff.lint]
+select = ["D"]
+ignore = ["D203", "D213", "D401", "D404", "D406", "D413"]
+
+[tool.ruff.lint.pydocstyle]
+ignore-var-parameters = true
+
 [project.urls]
 Source = "https://github.com/ansys/pydpf-post"
 
 [project.optional-dependencies]
 graphics = [
     "pyvista>=0.24.0",
+    "ansys-tools-visualization-interface>=0.13.0",
 ]
 
 plotting = [
     "pyvista>=0.24.0",
+    "ansys-tools-visualization-interface>=0.13.0",
 ]
 
 [tool.pytest.ini_options]
