@@ -3,13 +3,14 @@ exclude: |
         doc/styles/
     )
 repos:
+
 - repo: https://github.com/psf/black
-  rev: 23.1.0
+  rev: b0d1fba7ac3be53c71fb0d3211d911e629f8aecb  # frozen: 23.1.0
   hooks:
   - id: black
 
 - repo: https://github.com/pycqa/isort
-  rev: 5.12.0
+  rev: e44834b7b294701f596c9118d6c370f86671a50d  # frozen: 5.12.0
   hooks:
   - id: isort
     args: [
@@ -21,13 +22,13 @@ repos:
     ]
 
 - repo: https://github.com/PyCQA/flake8
-  rev: 6.0.0
+  rev: b9a7794c4f425ef8419081e6993f99419cc667ea  # frozen: 6.0.0
   hooks:
   - id: flake8
     exclude: conf.py
 
 - repo: https://github.com/codespell-project/codespell
-  rev: v2.2.6
+  rev: 6e41aba91fb32e9feb741a6258eefeb9c6e4a482  # frozen: v2.2.6
   hooks:
   - id: codespell
     args: [
@@ -39,20 +40,20 @@ repos:
     exclude: conf.py
 
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: v0.17.3
+  rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c  # frozen: v0.17.3
   hooks:
   - id: ruff-check
     types: [python]
     exclude: ^(tests|examples)/
 
 - repo: https://github.com/pre-commit/pre-commit-hooks
-  rev: v4.4.0
+  rev: f71fa2c1f9cf5cb705f73dffe4b21f7c61470ba9  # frozen: v4.4.0
   hooks:
   - id: check-merge-conflict
   - id: debug-statements
 
 -   repo: https://github.com/ansys/pre-commit-hooks
-    rev: v0.4.4
+    rev: f2c2a711a0e22fc1f5d7344d898063e3fa4069ec  # frozen: v0.4.4
     hooks:
     -   id: add-license-headers
         args:
@@ -60,6 +61,6 @@ repos:
 
 # this validates our github workflow files
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 0.21.0
+  rev: fe49fe4d6a9f24ce1ab3b7fb7fa6df8b89aa5b64  # frozen: 0.21.0
   hooks:
     - id: check-github-workflows
